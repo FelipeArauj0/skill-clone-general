@@ -1,7 +1,7 @@
 ---
 name: clone-ficha-tecnica
 description: Cria a ficha técnica de personagem (clone com IA) de uma pessoa a partir das fotos dela e gera novas fotos fiéis ao rosto, copiando o JSON de uma foto de referência.
-license: CC BY-NC 4.0. © 2026 Okasio / Felipe Araujo. Veja LICENSE e NOTICE.md no repositório.
+license: CC BY 4.0. © 2026 Okasio / Felipe Araujo. Veja LICENSE e NOTICE.md no repositório.
 metadata:
   author: Okasio / Felipe Araujo
   version: "1.0.0"
@@ -118,4 +118,4 @@ Fotos do rosto são dado pessoal sensível (biometria) em várias leis, inclusiv
 
 ---
 
-Skill criada por Felipe Araujo, CEO da Okasio. Licença CC BY-NC 4.0: pode usar e adaptar com crédito, sem vender a skill.
+Skill criada por Felipe Araujo, CEO da Okasio. Licença CC BY 4.0: livre para usar e adaptar, mantendo o crédito.
