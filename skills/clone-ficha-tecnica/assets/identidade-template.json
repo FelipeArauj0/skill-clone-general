@@ -1,0 +1,44 @@
+{
+  "_instrucoes": "Preencha olhando as 6 fotos de entrada. Descreva só o que aparece nas fotos, sem embelezar. Os valores ficam em inglês porque vão para o gerador de imagem. Mostre o cartão para a pessoa confirmar antes de gerar a ficha.",
+  "person": {
+    "apparent_age": "",
+    "gender_presentation": "",
+    "height_and_build": "",
+    "skin": {
+      "tone": "",
+      "undertone": "",
+      "texture": "natural texture with visible pores"
+    }
+  },
+  "face": {
+    "shape": "",
+    "forehead": "",
+    "cheekbones_and_cheeks": "",
+    "jaw_and_chin": ""
+  },
+  "eyes_and_brows": {
+    "eye_color": "",
+    "eye_shape_and_spacing": "",
+    "eyebrows": ""
+  },
+  "nose": {
+    "front": "",
+    "profile_projection": "take from the side-profile photo"
+  },
+  "mouth": {
+    "lips": "",
+    "teeth_and_smile": "",
+    "dental_appliance": "none"
+  },
+  "hair": {
+    "color": "",
+    "texture": "",
+    "length_and_cut": "",
+    "hairline": ""
+  },
+  "facial_hair": "none",
+  "eyewear": "none",
+  "signature_marks": [],
+  "sheet_outfit": "",
+  "identity_prompt_en": "Uma frase única em inglês juntando todos os campos acima. Ex.: tall Brazilian man around 40, light-brown skin with natural texture, short dark brown hair with gray at the temples, short salt-and-pepper beard, brown eyes, faint forehead lines and crow's feet"
+}

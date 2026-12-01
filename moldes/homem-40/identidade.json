@@ -1,0 +1,44 @@
+{
+  "_nota": "Pessoa fictícia gerada por IA para servir de molde. Não representa ninguém real.",
+  "person": {
+    "apparent_age": "around 40",
+    "gender_presentation": "man",
+    "height_and_build": "tall, about 1.88 m, lean build",
+    "skin": {
+      "tone": "light-brown",
+      "undertone": "warm",
+      "texture": "natural texture with visible pores, faint forehead lines and crow's feet"
+    }
+  },
+  "face": {
+    "shape": "long oval",
+    "forehead": "medium-high",
+    "cheekbones_and_cheeks": "defined cheekbones, lean cheeks",
+    "jaw_and_chin": "defined jaw covered by short beard"
+  },
+  "eyes_and_brows": {
+    "eye_color": "brown",
+    "eye_shape_and_spacing": "almond-shaped, average spacing",
+    "eyebrows": "dark brown, medium thickness, straight"
+  },
+  "nose": {
+    "front": "medium width, straight bridge",
+    "profile_projection": "straight bridge with a slightly rounded tip"
+  },
+  "mouth": {
+    "lips": "medium, upper lip partly covered by mustache",
+    "teeth_and_smile": "even teeth, wide smile that creases the eyes",
+    "dental_appliance": "none"
+  },
+  "hair": {
+    "color": "dark brown with gray at the temples",
+    "texture": "straight to slightly wavy",
+    "length_and_cut": "short on the sides, a bit longer on top",
+    "hairline": "slight receding corners"
+  },
+  "facial_hair": "short salt-and-pepper beard and mustache",
+  "eyewear": "none",
+  "signature_marks": ["gray at the temples", "salt-and-pepper beard", "crow's feet when smiling"],
+  "sheet_outfit": "plain navy blue crew-neck t-shirt, gray chino trousers, white low-top sneakers",
+  "identity_prompt_en": "tall Brazilian man around 40, light-brown skin with natural texture, short dark brown hair with gray at the temples, short salt-and-pepper beard, brown eyes, the same face shape, nose, ears, eyebrows and forehead lines as in the photos"
+}

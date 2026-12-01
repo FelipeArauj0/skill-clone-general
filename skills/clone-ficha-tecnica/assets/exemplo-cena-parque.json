@@ -1,0 +1,34 @@
+{
+  "image_type": "photorealistic outdoor portrait",
+  "watermark": "none: clean image, no logos, no stock overlays, no text on top",
+  "subject": {
+    "pose": "standing, relaxed shoulders, head-and-shoulders framing",
+    "head": "facing the camera, eyes into the lens",
+    "expression": "gentle warm closed-mouth smile",
+    "wardrobe": "the outfit from the character sheet",
+    "accessories": "none"
+  },
+  "environment": {
+    "location": "city park with tall trees",
+    "main_objects": ["trees", "grass"],
+    "background": "soft green and golden bokeh",
+    "screens_or_signs": "no readable text, no logos"
+  },
+  "camera": {
+    "height_and_angle": "eye level, straight on",
+    "framing": "head and shoulders, face centered",
+    "lens": "85mm",
+    "depth_of_field": "very shallow, strong background blur",
+    "aspect_ratio": "1:1"
+  },
+  "lighting": {
+    "type": "golden hour sunlight",
+    "direction": "behind the subject through the trees, soft rim light on the hair",
+    "color_temperature": "warm, about 3500K",
+    "contrast": "soft"
+  },
+  "color_palette": ["warm gold", "soft green", "white", "warm skin tones"],
+  "mood": "inviting, approachable, calm",
+  "style": "natural portrait photography, realistic skin texture",
+  "adaptations": ["profile picture: square 1:1 with the face centered"]
+}

@@ -1,0 +1,44 @@
+{
+  "_nota": "Pessoa fictícia gerada por IA para servir de molde. Não representa ninguém real.",
+  "person": {
+    "apparent_age": "25",
+    "gender_presentation": "woman",
+    "height_and_build": "about 1.65 m, slim build",
+    "skin": {
+      "tone": "light",
+      "undertone": "warm",
+      "texture": "natural texture with visible pores, no makeup"
+    }
+  },
+  "face": {
+    "shape": "oval",
+    "forehead": "medium-high",
+    "cheekbones_and_cheeks": "soft cheekbones",
+    "jaw_and_chin": "soft jaw, slightly pointed chin"
+  },
+  "eyes_and_brows": {
+    "eye_color": "brown",
+    "eye_shape_and_spacing": "almond-shaped, average spacing",
+    "eyebrows": "natural brown, medium thickness, soft arch"
+  },
+  "nose": {
+    "front": "medium, straight",
+    "profile_projection": "straight bridge with a slightly upturned tip"
+  },
+  "mouth": {
+    "lips": "medium, natural color",
+    "teeth_and_smile": "even teeth, open smile",
+    "dental_appliance": "none"
+  },
+  "hair": {
+    "color": "medium brown",
+    "texture": "wavy",
+    "length_and_cut": "long, past the shoulders, center-ish part",
+    "hairline": "natural, a few baby hairs"
+  },
+  "facial_hair": "none",
+  "eyewear": "none",
+  "signature_marks": ["light freckles across the nose and cheeks", "long wavy brown hair"],
+  "sheet_outfit": "plain white crew-neck t-shirt, light-blue straight jeans, white low-top sneakers",
+  "identity_prompt_en": "25-year-old Brazilian woman, light warm skin with natural texture and light freckles across the nose and cheeks, long wavy brown hair past the shoulders, brown eyes, the same face shape, nose, lips, eyebrows and chin as in the photos, no makeup added"
+}

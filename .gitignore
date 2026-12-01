@@ -1,0 +1,18 @@
+# Suas fotos e fichas são dados pessoais sensíveis: nunca suba para um repositório público.
+minhas-fotos/
+fotos/
+privado/
+meu-clone/
+*.heic
+*.HEIC
+
+# Pacote gerado para a aba Releases
+dist/
+
+# Segredos e lixo do sistema
+.env
+.env.*
+*.key
+*.pem
+.DS_Store
+Thumbs.db

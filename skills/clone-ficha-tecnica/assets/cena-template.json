@@ -1,0 +1,35 @@
+{
+  "_instrucoes": "Descreva a foto de referência sem descrever a identidade de quem aparece nela. Valores em inglês. Registre em 'adaptations' o que a pessoa pediu para mudar.",
+  "image_type": "",
+  "watermark": "none: clean image, no logos, no stock overlays, no text on top",
+  "subject": {
+    "pose": "",
+    "head": "",
+    "expression": "",
+    "wardrobe": "",
+    "accessories": ""
+  },
+  "environment": {
+    "location": "",
+    "main_objects": [],
+    "background": "",
+    "screens_or_signs": "no readable text, no logos"
+  },
+  "camera": {
+    "height_and_angle": "",
+    "framing": "",
+    "lens": "",
+    "depth_of_field": "",
+    "aspect_ratio": ""
+  },
+  "lighting": {
+    "type": "",
+    "direction": "",
+    "color_temperature": "",
+    "contrast": ""
+  },
+  "color_palette": [],
+  "mood": "",
+  "style": "",
+  "adaptations": []
+}

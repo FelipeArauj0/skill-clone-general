@@ -1,0 +1,34 @@
+{
+  "image_type": "photorealistic lifestyle photograph, developer workspace",
+  "watermark": "none: clean image, no logos, no stock overlays, no text on top",
+  "subject": {
+    "pose": "seated at a wooden desk, upper body leaning slightly forward, both hands on a black keyboard typing, forearms resting on the desk edge",
+    "head": "side profile turned to the right, eyes on the monitors",
+    "expression": "warm natural smile showing teeth",
+    "wardrobe": "the outfit from the character sheet",
+    "accessories": "his/her own eyeglasses if they wear them"
+  },
+  "environment": {
+    "location": "bright minimal home office",
+    "main_objects": ["light natural wood desk", "black keyboard and mouse", "two monitors with a dark code editor and a light dashboard", "light wooden bookshelf with a few books"],
+    "background": "plain off-white wall, bookshelf at the upper right",
+    "screens_or_signs": "no readable text, no logos"
+  },
+  "camera": {
+    "height_and_angle": "eye level, three-quarter side view from the subject's left",
+    "framing": "subject on the left, monitors on the right, face inside the central area of the square",
+    "lens": "35mm",
+    "depth_of_field": "shallow, background softly blurred",
+    "aspect_ratio": "1:1"
+  },
+  "lighting": {
+    "type": "soft natural window daylight",
+    "direction": "front-left",
+    "color_temperature": "neutral, about 5000K",
+    "contrast": "low to medium, airy"
+  },
+  "color_palette": ["off-white", "warm light wood", "navy", "charcoal", "soft blue screen glow"],
+  "mood": "focused, friendly, professional",
+  "style": "natural commercial photo, realistic skin texture, no heavy grading",
+  "adaptations": ["profile picture: square 1:1 with the face inside the central circle"]
+}
