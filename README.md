@@ -86,4 +86,4 @@ Fotos do rosto são dado pessoal sensível (biometria). **Nunca suba as suas fot
 Licença [CC BY 4.0](LICENSE): livre para usar, adaptar e compartilhar, inclusive em uso comercial, mantendo o crédito a Felipe Araujo / Okasio. As fotos que você criar com a skill são suas e não precisam de crédito. Como dar crédito e uso da marca em [NOTICE.md](NOTICE.md).
 
 Instagram [@okasiotec](https://instagram.com/okasiotec) · [okasio.com.br](https://okasio.com.br)    
-Bora trabalhar :) 
+Iai vamos trabalhar juntos, Qual é a ocasião da sua empresa ?
