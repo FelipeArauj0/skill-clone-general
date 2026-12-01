@@ -24,7 +24,7 @@ O passo a passo completo está em [`skills/clone-ficha-tecnica/SKILL.md`](skills
 
 ## Instalar
 
-Baixe **`clone-ficha-tecnica.zip`** na aba [Releases](https://github.com/FelipeArauj0/skill-clone-general/releases).
+Baixe o pacote pronto: **[clone-ficha-tecnica.zip](https://github.com/FelipeArauj0/skill-clone-general/raw/main/download/clone-ficha-tecnica.zip)** (fica na pasta `download/`).
 
 ### Claude (site e app)
 
@@ -63,6 +63,7 @@ Use os moldes para conferir se as suas fotos estão no padrão.
 
 ```text
 skills/clone-ficha-tecnica/   a skill (é esta pasta que vai no zip)
+download/                     o zip pronto para enviar ao Claude ou ao ChatGPT
   SKILL.md                    passo a passo principal
   references/                 guias de cada etapa
   assets/                     modelos JSON e exemplos de cena

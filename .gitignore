@@ -6,7 +6,7 @@ meu-clone/
 *.heic
 *.HEIC
 
-# Pacote gerado para a aba Releases
+# Pasta temporária de build (o zip publicado fica em download/)
 dist/
 
 # Segredos e lixo do sistema

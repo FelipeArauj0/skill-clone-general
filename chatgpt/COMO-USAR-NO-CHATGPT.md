@@ -8,7 +8,7 @@ O que muda é onde ela entra, conforme o seu plano.
 
 Pela central de ajuda da OpenAI (dez/2026), as Skills pessoais estão disponíveis nesses planos.
 
-1. Baixe `clone-ficha-tecnica.zip` na aba **Releases** deste repositório.
+1. Baixe o [clone-ficha-tecnica.zip](https://github.com/FelipeArauj0/skill-clone-general/raw/main/download/clone-ficha-tecnica.zip) (pasta `download/` deste repositório).
 2. No ChatGPT, abra **Plugins** na barra lateral e vá na aba **Skills**.
 3. Clique em **Create** e depois em **Upload from your computer**.
 4. Envie o arquivo. O ChatGPT verifica a skill antes de liberar.
